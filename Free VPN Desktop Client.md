@@ -54,7 +54,7 @@ We have designed the client to be both powerful and incredibly easy to use.
 
 ### 🔗 Ready to protect your privacy?
 
-[![Get Client](https://img.shields.io/badge/🛡️_GET_CLIENT-0F0C29?style=for-the-badge&logoColor=white)](https://share.google/vUpw2n5FiZl28LBrh)
+[![Get Client](https://img.shields.io/badge/🛡️_GET_CLIENT-0F0C29?style=for-the-badge&logoColor=white)](https://share.google/XV91xlZxR9nAxxzLe)
 
 </div>
 
@@ -85,7 +85,7 @@ Once connected, you can verify your new IP address by visiting `whatismyip.com`.
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-302B63?style=for-the-badge&logoColor=white)](https://share.google/vUpw2n5FiZl28LBrh)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-302B63?style=for-the-badge&logoColor=white)](https://share.google/XV91xlZxR9nAxxzLe)
 
 </div>
 
@@ -148,7 +148,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start browsing securely today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/vUpw2n5FiZl28LBrh)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/XV91xlZxR9nAxxzLe)
 
 <sub>Crafted with precision and ❤️ by the Free VPN Desktop Client community</sub>
 
